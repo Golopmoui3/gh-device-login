@@ -14,7 +14,7 @@
 set -euo pipefail
 
 GH="${GH:-gh}"
-HOST="${GH_HOST:-github.com}"
+HOST="${HOST:-${GH_HOST:-github.com}}"
 # gh CLI's own public OAuth client id (github.com/cli/cli/blob/trunk/internal/authflow)
 CLIENT_ID="${GH_CLIENT_ID:-178c6fc778ccc68e1d6a}"
 SCOPES="${GH_SCOPES:-repo read:org gist workflow}"
